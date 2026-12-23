@@ -1,4 +1,4 @@
-elements.h2so4 = {
+elements.sulfuric_acid = {
     color: ["#d4e857", "#c5db3b"],
     behavior: behaviors.LIQUID,
     category: "liquids",
