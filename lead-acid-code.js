@@ -8,7 +8,7 @@ elements.sulfuric_acid = {
         "lead": {
             func: function(a, b) {
                 if (!b.charge && !b.chargeCD) { b.charge = 1; }
-                if (Math.random() < 0.0002) {
+                if (Math.random() < 0.002) {
                     changePixel(b, "pbso4");
                     changePixel(a, "water");
                 }
@@ -17,7 +17,7 @@ elements.sulfuric_acid = {
         "pbo2": {
             func: function(a, b) {
                 if (!b.charge && !b.chargeCD) { b.charge = 1; }
-                if (Math.random() < 0.0002) {
+                if (Math.random() < 0.002) {
                     changePixel(b, "pbso4");
                     changePixel(a, "water");
                 }
